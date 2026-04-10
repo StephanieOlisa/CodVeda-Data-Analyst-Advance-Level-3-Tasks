@@ -161,7 +161,7 @@ To create an interactive dashboard that visualizes customer churn patterns and i
 
 ### 📸 Dashboard Preview
 <img width="1195" height="629" alt="Screenshot 2026-04-10 221254" src="https://github.com/user-attachments/assets/6be3579c-4b45-42d5-bddc-9b9c59e2c7fa" />
-<img width="1195" height="630" alt="Screenshot 2026-04-10 221315" src="https://github.com/user-attachments/assets/2fefd30e-e29a-4365-ac34-69f2c0ac0a99" />
+<img width="1193" height="670" alt="Screenshot 2026-04-10 223446" src="https://github.com/user-attachments/assets/9e409715-ad5c-4cb7-811d-ac61e3305609" />
 
 ---
 
